@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>贾宝玉王熙凤_红楼梦人物关系深度解读_古典文学视频品牌</title>
+<meta name="description" content="怡红影画官方网站，专注红楼梦人物与贾宝玉王熙凤等经典文本的原创高清视频解读，企业级内容生态与创作者社区。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b1c14'/%3E%3Ccircle cx='32' cy='26' r='11' fill='%23c9432c'/%3E%3Cpath d='M14 54c4-12 32-12 36 0z' fill='%23e0b64c'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#2b1c14;
+  --paper:#f6efe4;
+  --paper2:#efe4d2;
+  --red:#c9432c;
+  --red-d:#9e2f1e;
+  --gold:#c79a3c;
+  --olive:#6b6a3a;
+  --line:rgba(43,28,20,.16);
+  --shadow:0 10px 30px -14px rgba(43,28,20,.45);
+  --radius:4px;
+  --head-h:0px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Songti SC","Source Han Serif SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  background-image:radial-gradient(rgba(43,28,20,.05) 1px,transparent 1px);
+  background-size:22px 22px;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{font-weight:700;line-height:1.3;margin:0 0 .5em;}
+h1{font-size:clamp(2rem,4.4vw,3.4rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.4rem,2.4vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.5vw,1.22rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.sticky-stack{position:sticky;top:0;z-index:90;}
+
+/* 公告条 */
+.announce{
+  background:var(--ink);color:#f3e7d3;font-size:.82rem;
+  display:flex;align-items:center;gap:12px;
+  padding:7px 0;
+}
+.announce .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.announce .tag{
+  background:var(--gold);color:var(--ink);font-weight:700;
+  padding:1px 8px;border-radius:999px;font-size:.72rem;letter-spacing:.08em;white-space:nowrap;
+}
+.announce p{margin:0;font-size:.82rem;line-height:1.5;}
+.announce .new{color:#f0c869;}
+
+/* 页头 */
+header.site{
+  background:rgba(246,239,228,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:20px;padding:12px 0;}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0;}
+.brand .mark{
+  width:38px;height:38px;border-radius:50%;background:var(--red);
+  display:grid;place-items:center;color:#f6efe4;font-weight:700;font-size:1rem;
+  box-shadow:inset 0 0 0 2px rgba(246,239,228,.5);
+}
+.brand .txt b{display:block;font-size:1.06rem;letter-spacing:.12em;}
+.brand .txt span{font-size:.66rem;letter-spacing:.26em;color:var(--olive);}
+nav.main{margin-left:auto;}
+nav.main ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.92rem;}
+nav.main a{position:relative;padding:6px 0;color:#4a362a;}
+nav.main a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--red);
+  transition:width .28s;
+}
+nav.main a:hover::after{width:100%;}
+.tools{display:flex;align-items:center;gap:10px;}
+.searchbox{position:relative;}
+.searchbox input{
+  font-family:inherit;font-size:.85rem;color:var(--ink);
+  background:#fffdf7;border:1px solid var(--line);border-radius:999px;
+  padding:7px 14px;width:170px;transition:.25s;
+}
+.searchbox input:focus{outline:none;border-color:var(--red);width:210px;box-shadow:0 0 0 3px rgba(201,67,44,.12);}
+.search-hint{
+  position:absolute;top:calc(100% + 8px);left:0;right:0;background:#fffdf7;
+  border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow);
+  font-size:.8rem;padding:8px 12px;display:none;z-index:40;color:#5a4434;
+}
+.search-hint.on{display:block;}
+.btn{
+  font-family:inherit;cursor:pointer;border:1px solid var(--red);background:var(--red);
+  color:#fff8ec;padding:7px 16px;border-radius:999px;font-size:.85rem;letter-spacing:.06em;
+  transition:.22s;
+}
+.btn:hover{background:var(--red-d);border-color:var(--red-d);transform:translateY(-1px);}
+.btn.ghost{background:transparent;color:var(--red);}
+.btn.ghost:hover{background:rgba(201,67,44,.08);color:var(--red-d);}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:6px;
+  width:40px;height:36px;cursor:pointer;color:var(--ink);font-size:1.1rem;line-height:1;}
+
+/* 首屏 */
+.hero{position:relative;overflow:hidden;background:var(--paper2);border-bottom:1px solid var(--line);}
+.hero-grid{
+  display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(20px,4vw,56px);
+  align-items:center;padding:clamp(28px,5vw,64px) 0 clamp(32px,5vw,68px);
+}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.76rem;letter-spacing:.22em;
+  color:var(--red-d);border:1px solid rgba(201,67,44,.35);padding:4px 12px;border-radius:999px;
+  margin-bottom:18px;background:rgba(201,67,44,.06);
+}
+.hero h1 em{font-style:normal;color:var(--red);}
+.hero .lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#4a362a;max-width:34em;}
+.hero .intro{
+  border-left:3px solid var(--gold);padding-left:16px;color:#5a4434;font-size:.95rem;
+  margin:18px 0 24px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px;}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:440px;}
+.stat{
+  background:#fffdf7;border:1px solid var(--line);border-radius:var(--radius);
+  padding:12px 10px;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.2rem,2vw,1.5rem);color:var(--red-d);letter-spacing:.02em;}
+.stat span{font-size:.74rem;color:#6d5646;letter-spacing:.08em;}
+.hero-art{position:relative;}
+.hero-art figure{margin:0;border-radius:6px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(43,28,20,.75);border:1px solid var(--line);background:#fffdf7;}
+.hero-art figcaption{
+  font-size:.78rem;color:#6d5646;padding:10px 14px;background:#fffdf7;border-top:1px dashed var(--line);
+  display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+}
+.hero-art .badge{
+  position:absolute;top:14px;left:14px;background:var(--red);color:#fff8ec;font-size:.72rem;
+  letter-spacing:.16em;padding:4px 10px;border-radius:2px;z-index:2;
+}
+
+/* 通用 section */
+section{padding:clamp(40px,6vw,76px) 0;scroll-margin-top:130px;}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:28px;flex-wrap:wrap;}
+.sec-head .kicker{font-size:.74rem;letter-spacing:.28em;color:var(--red-d);display:block;margin-bottom:6px;}
+.sec-head p{margin:0;font-size:.9rem;color:#6d5646;max-width:44em;}
+.rule{height:1px;background:var(--line);border:0;margin:0 0 28px;}
+
+/* 焦点区 */
+.focus-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(18px,3vw,36px);align-items:start;}
+.focus-main{background:#fffdf7;border:1px solid var(--line);border-radius:6px;overflow:hidden;box-shadow:var(--shadow);}
+.focus-main figure{margin:0;position:relative;}
+.focus-main .play{
+  position:absolute;right:14px;bottom:14px;width:46px;height:46px;border-radius:50%;
+  background:rgba(43,28,20,.72);color:#f6efe4;display:grid;place-items:center;font-size:1rem;
+  border:1px solid rgba(246,239,228,.6);
+}
+.focus-main .body{padding:18px 20px 22px;}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px;}
+.tag{
+  font-size:.72rem;letter-spacing:.06em;color:var(--red-d);background:rgba(201,67,44,.09);
+  border:1px solid rgba(201,67,44,.22);padding:2px 9px;border-radius:999px;
+}
+.meta{font-size:.78rem;color:#7a6353;display:flex;gap:12px;flex-wrap:wrap;}
+.rec-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px;}
+.rec-list li{border-bottom:1px dashed var(--line);padding:14px 2px;}
+.rec-list li:last-child{border-bottom:0;}
+.rec-list h3{margin:0 0 4px;font-size:1rem;}
+.rec-list .num{color:var(--gold);font-weight:700;margin-right:8px;font-size:.9rem;}
+.rec-list p{margin:0;font-size:.85rem;color:#6d5646;}
+.rec-list .meta{margin-top:6px;}
+
+/* 视频列表 */
+.video-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+.vcard{
+  background:#fffdf7;border:1px solid var(--line);border-radius:6px;padding:20px;
+  transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.vcard:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(201,67,44,.4);}
+.vcard h3{margin-bottom:6px;}
+.vcard .desc{font-size:.88rem;color:#5a4434;flex:1;}
+.vcard figure{margin:0 0 14px;border-radius:4px;overflow:hidden;border:1px solid var(--line);}
+.vcard .foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;font-size:.78rem;color:#7a6353;}
+.act{
+  font-family:inherit;cursor:pointer;background:none;border:1px solid var(--line);border-radius:999px;
+  padding:3px 11px;font-size:.76rem;color:#5a4434;transition:.2s;display:inline-flex;align-items:center;gap:5px;
+}
+.act:hover{border-color:var(--red);color:var(--red-d);background:rgba(201,67,44,.06);}
+.act.liked{background:var(--red);border-color:var(--red);color:#fff8ec;}
+.act.saved{color:var(--red-d);border-color:var(--red);background:rgba(201,67,44,.1);}
+
+/* 主题解析 */
+.analysis{background:linear-gradient(180deg,var(--paper2),var(--paper));border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.analysis-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:36px;align-items:start;}
+.analysis-grid .side{background:#fffdf7;border:1px solid var(--line);border-radius:6px;padding:22px;box-shadow:var(--shadow);}
+.analysis h3{color:var(--red-d);border-left:4px solid var(--gold);padding-left:12px;margin-top:1.4em;}
+.analysis h3:first-child{margin-top:0;}
+.quote{
+  font-style:italic;color:#5a4434;border-left:3px solid var(--red);padding:8px 0 8px 16px;margin:18px 0;
+  background:rgba(201,67,44,.04);font-size:.95rem;
+}
+.timeline{list-style:none;margin:0;padding:0;}
+.timeline li{position:relative;padding:0 0 20px 22px;border-left:1px solid var(--line);}
+.timeline li::before{content:"";position:absolute;left:-5px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--red);}
+.timeline b{display:block;font-size:.95rem;}
+.timeline span{font-size:.8rem;color:#7a6353;}
+
+/* 专题 */
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;}
+.topic{background:#fffdf7;border:1px solid var(--line);border-radius:6px;padding:22px;box-shadow:var(--shadow);}
+.topic .status{font-size:.72rem;color:var(--olive);letter-spacing:.1em;}
+.topic h3{margin:6px 0 8px;}
+.topic ul{list-style:none;margin:12px 0 0;padding:0;font-size:.86rem;}
+.topic ul li{padding:7px 0;border-bottom:1px dashed var(--line);display:flex;gap:8px;}
+.topic ul li:last-child{border-bottom:0;}
+.topic ul li::before{content:"◆";color:var(--gold);font-size:.6rem;line-height:1.9;}
+
+/* 作者 */
+.authors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px;}
+.author{
+  background:#fffdf7;border:1px solid var(--line);border-radius:6px;padding:20px;text-align:center;
+  transition:transform .25s,border-color .25s;display:flex;flex-direction:column;align-items:center;
+}
+.author:hover{transform:translateY(-3px);border-color:rgba(201,67,44,.4);}
+.avatar{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:1.3rem;color:#fff8ec;margin-bottom:10px;}
+.author h3{margin:0 0 2px;font-size:1.02rem;}
+.author .field{font-size:.76rem;color:var(--red-d);letter-spacing:.1em;margin-bottom:8px;}
+.author p{font-size:.83rem;color:#5a4434;text-align:left;margin:0 0 10px;}
+.author .nums{font-size:.76rem;color:#7a6353;display:flex;gap:14px;margin-bottom:10px;}
+.author .act{align-self:center;}
+
+/* 评价 */
+.reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+.review{background:#fffdf7;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;padding:16px 18px;}
+.review .who{font-size:.8rem;color:var(--red-d);font-weight:700;margin-bottom:4px;}
+.review p{font-size:.86rem;margin:0 0 8px;color:#4a362a;}
+.review .meta{font-size:.74rem;}
+.score-sum{background:var(--ink);color:#f3e7d3;border-radius:6px;padding:20px 22px;margin-bottom:22px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
+.score-sum b{font-size:2.4rem;color:var(--gold);line-height:1;}
+.score-sum span{font-size:.85rem;}
+
+/* 动态 & 合作 */
+.news{list-style:none;margin:0;padding:0;}
+.news li{display:flex;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line);align-items:baseline;}
+.news time{font-size:.78rem;color:var(--red-d);white-space:nowrap;letter-spacing:.04em;}
+.news b{display:block;font-size:.95rem;}
+.news p{margin:2px 0 0;font-size:.83rem;color:#6d5646;}
+.partners{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;}
+.partner{
+  border:1px solid var(--line);background:#fffdf7;border-radius:4px;padding:12px 20px;
+  font-size:.88rem;letter-spacing:.06em;color:#4a362a;
+}
+
+/* FAQ */
+details{background:#fffdf7;border:1px solid var(--line);border-radius:4px;padding:0 18px;margin-bottom:10px;}
+details summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px;font-size:.94rem;}
+details summary::-webkit-details-marker{display:none;}
+details summary::after{content:"＋";color:var(--red);font-weight:400;}
+details[open] summary::after{content:"－";}
+details p{margin:0 0 16px;font-size:.87rem;color:#5a4434;}
+
+/* 联系 */
+.contact-band{background:var(--ink);color:#f3e7d3;}
+.contact-band .inner{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center;}
+.contact-band h2{color:#f6efe4;}
+.contact-band p{color:#cfc0ac;font-size:.92rem;}
+.contact-band .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;}
+.contact-band .btn{background:var(--gold);border-color:var(--gold);color:var(--ink);}
+.contact-band .btn:hover{background:#d8ad57;border-color:#d8ad57;}
+.contact-band .btn.ghost{background:transparent;color:#f3e7d3;border-color:rgba(243,231,211,.4);}
+.contact-info{font-size:.88rem;color:#cfc0ac;}
+.contact-info b{color:#f0c869;font-weight:400;}
+
+/* 页脚 */
+footer.site{background:#1d130d;color:#b7a894;padding:48px 0 24px;font-size:.85rem;}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px;margin-bottom:34px;}
+.foot-grid h4{color:#f0e6d6;font-size:.92rem;letter-spacing:.14em;margin-bottom:12px;}
+.foot-grid ul{list-style:none;margin:0;padding:0;}
+.foot-grid li{margin-bottom:8px;}
+.foot-grid a:hover{color:#f0c869;}
+.foot-brand .mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#f6efe4;font-weight:700;margin-right:10px;}
+.foot-brand b{color:#f0e6d6;letter-spacing:.1em;font-size:1rem;}
+.copyright{border-top:1px solid rgba(183,168,148,.2);padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.78rem;color:#8a7a68;}
+
+/* Toast & Modal */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#f6efe4;padding:10px 22px;border-radius:999px;font-size:.85rem;
+  box-shadow:var(--shadow);transition:.3s;z-index:200;letter-spacing:.04em;
+}
+.toast.on{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(29,19,13,.66);display:none;place-items:center;z-index:180;padding:20px;
+}
+.modal-mask.on{display:grid;}
+.modal{
+  background:var(--paper);border-radius:6px;max-width:460px;width:100%;padding:26px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);
+  border-top:4px solid var(--red);
+}
+.modal h3{margin-top:0;}
+.modal p{font-size:.9rem;color:#5a4434;}
+.modal .close{
+  float:right;background:none;border:0;font-size:1.2rem;cursor:pointer;color:#7a6353;line-height:1;
+}
+.modal textarea{
+  width:100%;font-family:inherit;font-size:.9rem;padding:10px;border:1px solid var(--line);border-radius:4px;
+  background:#fffdf7;resize:vertical;min-height:90px;color:var(--ink);
+}
+.modal label{font-size:.8rem;color:var(--red-d);letter-spacing:.08em;display:block;margin-bottom:4px;}
+#toTop{
+  position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--red);color:#fff8ec;border:0;cursor:pointer;font-size:1rem;display:none;place-items:center;
+  box-shadow:var(--shadow);z-index:120;transition:.2s;
+}
+#toTop.on{display:grid;}
+#toTop:hover{background:var(--red-d);transform:translateY(-2px);}
+
+@media (max-width:920px){
+  .hero-grid,.focus-grid,.analysis-grid,.contact-band .inner{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:var(--paper);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:0;padding:8px 0;}
+  nav.main ul li{padding:0 6vw;}
+  nav.main a{display:block;padding:12px 0;border-bottom:1px dashed var(--line);}
+  .navbar{flex-wrap:wrap;position:relative;}
+  .menu-toggle{display:block;order:0;}
+  .brand{order:1;}
+  nav.main{order:5;}
+  .tools{order:2;margin-left:auto;}
+  .searchbox input{width:130px;}
+  .searchbox input:focus{width:150px;}
+  section{scroll-margin-top:150px;}
+}
+@media (max-width:640px){
+  .video-two,.reviews{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .hero-actions .btn{flex:1;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-stack">
+  <div class="announce" role="region" aria-label="站内公告">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <p><span class="new">新增</span>《贾宝玉王熙凤关系图谱·第4集》已上线，同步更新“怡红影画”创作者激励计划第2期报名入口，投稿通道开放至12月20日。</p>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap navbar">
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+      <a class="brand" href="#top">
+        <span class="mark">怡</span>
+        <span class="txt"><b>怡红影画</b><span>YIHONG PICTURES</span></span>
+      </a>
+      <nav class="main" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">视频精选</a></li>
+          <li><a href="#analysis">主题解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#reviews">口碑评价</a></li>
+          <li><a href="#faq">帮助</a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <div class="searchbox">
+          <input type="search" id="siteSearch" placeholder="搜索人物、专题…" aria-label="站内搜索">
+          <div class="search-hint" id="searchHint"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">官方网站 · 古典文学影像品牌</span>
+        <h1 id="hero-title"><em>贾宝玉王熙凤</em>，一部被反复重读的人情经典</h1>
+        <p class="lead">怡红影画，专注红楼梦人物谱系与文本细读的原创高清视频品牌。我们用影像、访谈与考据，让贾宝玉王熙凤这些名字重新回到当代人的对话里。</p>
+        <p class="intro">作为国内深耕古典文学影像的垂直品牌，怡红影画官方网站持续运营高质量内容生态，与专业创作者一同打磨每一帧值得信赖的画面。用户至上的编辑原则，让每一次播放都成为一次有质量的阅读。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#videos">观看精选影像</a>
+          <a class="btn ghost" href="#authors">认识创作者</a>
+          <a class="btn ghost" href="#topics">进入专题企划</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1,280+</b><span>原创影像作品</span></div>
+          <div class="stat"><b>96.4 万</b><span>社区活跃用户</span></div>
+          <div class="stat"><b>47</b><span>签约创作者</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <span class="badge">品牌主视觉</span>
+        <figure>
+          <svg viewBox="0 0 760 470" role="img" aria-label="贾宝玉王熙凤主题主视觉：庭院回廊中两位人物剪影与摊开的书页" style="width:100%;height:auto;display:block;">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f3e3c9"/>
+                <stop offset="1" stop-color="#e3c9a3"/>
+              </linearGradient>
+              <linearGradient id="hall" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#3a2418"/>
+                <stop offset="1" stop-color="#6b4a30"/>
+              </linearGradient>
+            </defs>
+            <rect width="760" height="470" fill="url(#sky)"/>
+            <circle cx="620" cy="90" r="46" fill="#e6b25a" opacity=".85"/>
+            <circle cx="620" cy="90" r="66" fill="none" stroke="#c9432c" stroke-width="1.4" opacity=".55"/>
+            <path d="M0 300h760v170H0z" fill="#d9bd97" opacity=".7"/>
+            <path d="M90 300V180h58v120zM612 300V170h64v130z" fill="url(#hall)"/>
+            <path d="M60 180l60-40 60 40H60zM588 170l56-40 56 40H588z" fill="#8c2f20"/>
+            <path d="M148 180h464v14H148z" fill="#7a3a26" opacity=".8"/>
+            <path d="M170 194v106M590 194v106" stroke="#5a3622" stroke-width="7"/>
+            <path d="M195 194v106M565 194v106" stroke="#5a3622" stroke-width="4" opacity=".7"/>
+            <!-- 人物剪影：贾宝玉 -->
+            <g>
+              <circle cx="330" cy="246" r="19" fill="#2b1c14"/>
+              <path d="M310 268c0-16 40-16 40 0l10 74h-60z" fill="#2b1c14"/>
+              <path d="M312 268l18-8 18 8" stroke="#c9432c" stroke-width="3" fill="none"/>
+            </g>
+            <!-- 人物剪影：王熙凤 -->
+            <g>
+              <circle cx="440" cy="238" r="18" fill="#7c2417"/>
+              <path d="M420 258c0-15 40-15 40 0l12 84h-64z" fill="#7c2417"/>
+              <path d="M436 214c4-14 20-14 24 0" stroke="#c9432c" stroke-width="3" fill="none"/>
+            </g>
+            <ellipse cx="385" cy="410" rx="230" ry="20" fill="#b8926a" opacity=".5"/>
+            <!-- 书页 -->
+            <path d="M215 360l170-26 170 26-170 26z" fill="#fffdf7" stroke="#c9432c" stroke-width="1.4"/>
+            <path d="M385 334v52" stroke="#c9432c" stroke-width="1.2" opacity=".6"/>
+            <g stroke="#8a6a4a" stroke-width="1.6" opacity=".55">
+              <path d="M252 358h96M252 366h84M424 358h96M424 366h84"/>
+            </g>
+            <text x="380" y="440" text-anchor="middle" font-size="15" letter-spacing="6" fill="#7c5a3c" font-family="serif">一 部 人 情 的 经 典</text>
+          </svg>
+          <figcaption><span>主视觉：《回廊对读》 2026 冬季版</span><span>怡红影画 · 官方出品</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 焦点内容 -->
+  <section id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">EDITOR'S FOCUS</span>
+          <h2>焦点内容：贾宝玉王熙凤的三重关系</h2>
+        </div>
+        <p>本周编辑部推荐，从家族结构、语言机锋与影像改编三个视角，重新理解贾宝玉王熙凤在文本中的位置。</p>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-main">
+          <figure>
+            <svg viewBox="0 0 640 360" role="img" aria-label="贾宝玉与王熙凤关系图谱焦点封面：家族树与两条连线" style="width:100%;height:auto;display:block;">
+              <rect width="640" height="360" fill="#2b1c14"/>
+              <g stroke="#c9432c" stroke-width="1" opacity=".4">
+                <path d="M0 60h640M0 120h640M0 180h640M0 240h640M0 300h640"/>
+              </g>
+              <circle cx="190" cy="130" r="44" fill="#c79a3c"/>
+              <text x="190" y="137" text-anchor="middle" font-size="18" fill="#2b1c14" font-family="serif">宝玉</text>
+              <circle cx="450" cy="130" r="44" fill="#c9432c"/>
+              <text x="450" y="137" text-anchor="middle" font-size="18" fill="#fff8ec" font-family="serif">熙凤</text>
+              <path d="M234 130h172" stroke="#f0e6d6" stroke-width="2" stroke-dasharray="6 6"/>
+              <text x="320" y="118" text-anchor="middle" font-size="13" fill="#f0c869" font-family="serif">宗族脉络</text>
+              <circle cx="320" cy="255" r="38" fill="none" stroke="#f0e6d6" stroke-width="1.6"/>
+              <text x="320" y="250" text-anchor="middle" font-size="12" fill="#f0e6d6" font-family="serif">荣国府</text>
+              <text x="320" y="268" text-anchor="middle" font-size="11" fill="#b7a894" font-family="serif">权力与情感</text>
+              <path d="M210 165l70 58M430 165l-70 58" stroke="#c79a3c" stroke-width="1.6" opacity=".8"/>
+              <text x="320" y="325" text-anchor="middle" font-size="13" letter-spacing="4" fill="#b7a894" font-family="serif">第 4 集 · 关系图谱</text>
+            </svg>
+            <span class="play" aria-hidden="true">▶</span>
+          </figure>
+          <div class="body">
+            <div class="tagrow"><span class="tag">人物图谱</span><span class="tag">深度解读</span><span class="tag">高清正版</span></div>
+            <h3>《关系图谱·第4集：贾宝玉王熙凤如何在宗族结构里彼此映照》</h3>
+            <p style="font-size:.9rem;color:#5a4434;">以荣国府的家族树为骨架，梳理两条截然不同的性格线：一个是被保护的少年，一个是被倚重的管家。影像用大量原文对照与手绘关系图，让抽象的宗族关系变得可视。</p>
+            <div class="meta"><span>创作者：棠荫斋</span><span>时长 26:14</span><span>播放 38.6 万</span><span>收藏 2.1 万</span></div>
+            <div class="foot" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="act" data-like>👍 点赞 <span>1,204</span></button>
+              <button class="act" data-save>♡ 收藏</button>
+              <button class="act" data-share>复制链接</button>
+            </div>
+          </div>
+        </article>
+        <ul class="rec-list">
+          <li>
+            <h3><span class="num">01</span>《凤姐的一百种说话方式》</h3>
+            <p>拆解王熙凤在二十回中的语言策略，从寒暄到施压，语气的每一次转身都有迹可循。</p>
+            <div class="meta"><span>创作者：枕霞旧友</span><span>播放 21.8 万</span></div>
+          </li>
+          <li>
+            <h3><span class="num">02</span>《宝玉为什么总在回避长大》</h3>
+            <p>从“摔玉”到“出家”，把贾宝玉的成长弧线放到当代语境里讨论，弹幕最多的一集。</p>
+            <div class="meta"><span>创作者：栊翠庵主</span><span>播放 19.3 万</span></div>
+          </li>
+          <li>
+            <h3><span class="num">03</span>《两个人同框的五个名场面》</h3>
+            <p>逐帧拉片，看贾宝玉王熙凤同框时镜头如何安排站位、视线与光线的微妙差别。</p>
+            <div class="meta"><span>创作者：藕香榭</span><span>播放 16.5 万</span></div>
+          </li>
+          <li>
+            <h3><span class="num">04</span>《从判词到结局：改编剧的取舍》</h3>
+            <p>对比三种影视改编版本对王熙凤结局的处理，讨论创作者面对经典时的责任与自由。</p>
+            <div class="meta"><span>创作者：怡红影画编辑部</span><span>播放 12.7 万</span></div>
+          </li>
+          <li>
+            <h3><span class="num">05</span>《企业开放日：一次影像考据的现场》</h3>
+            <p>品牌开放日实录，带你走进我们的剪辑房与资料室，看一集视频如何从文本走到成片。</p>
+            <div class="meta"><span>官方发布</span><span>播放 8.4 万</span></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频精选 -->
+  <section id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">CURATED VIDEOS</span>
+          <h2>视频精选：贾宝玉王熙凤的多角度细读</h2>
+        </div>
+        <p>两列图文卡片，每条都由签约创作者独立完成，附原创标签与正版授权说明。重点内容配缩略图，其余节目以文字脉络呈现。</p>
+      </div>
+      <div class="video-two">
+        <article class="vcard">
+          <figure>
+            <svg viewBox="0 0 640 360" role="img" aria-label="视频缩略图：王熙凤语言策略中的三段对话气泡" style="width:100%;height:auto;display:block;">
+              <rect width="640" height="360" fill="#f0e3cd"/>
+              <rect x="40" y="50" width="230" height="86" rx="10" fill="#c9432c"/>
+              <text x="60" y="90" font-size="16" fill="#fff8ec" font-family="serif">“仔细你的皮”</text>
+              <text x="60" y="114" font-size="12" fill="#f3d7c7" font-family="serif">施压式寒暄</text>
+              <rect x="180" y="160" width="290" height="86" rx="10" fill="#fffdf7" stroke="#c9a15b"/>
+              <text x="200" y="200" font-size="16" fill="#2b1c14" font-family="serif">“我不过是个管家”</text>
+              <text x="200" y="224" font-size="12" fill="#7a6353" font-family="serif">身份式自谦</text>
+              <rect x="360" y="270" width="240" height="66" rx="10" fill="#6b6a3a"/>
+              <text x="380" y="308" font-size="15" fill="#f6efe4" font-family="serif">“横竖有我呢”</text>
+              <circle cx="560" cy="80" r="36" fill="#c79a3c" opacity=".8"/>
+            </svg>
+          </figure>
+          <h3>《王熙凤的一百种说话方式：从寒暄到施压》</h3>
+          <p class="desc">创作者把王熙凤的台词按场景分为五类，逐句标注语气与目的。视频后半段给出一个可复用的“读台词卡片法”，适合反复观看。</p>
+          <div class="tagrow"><span class="tag">人物访谈</span><span class="tag">语言分析</span><span class="tag">原创</span></div>
+          <div class="meta"><span>创作者：枕霞旧友</span><span>播放 21.8 万</span><span>时长 18:32</span></div>
+          <div class="foot">
+            <button class="act" data-like>👍 点赞 <span>986</span></button>
+            <button class="act" data-save>♡ 收藏</button>
+            <button class="act" data-share>分享</button>
+          </div>
+        </article>
+        <article class="vcard">
+          <figure>
+            <svg viewBox="0 0 640 360" role="img" aria-label="视频缩略图：少年剪影与一块通灵宝玉" style="width:100%;height:auto;display:block;">
+              <rect width="640" height="360" fill="#dbe3d6"/>
+              <circle cx="230" cy="150" r="70" fill="#2b1c14" opacity=".9"/>
+              <path d="M230 220c0 46 40 62 70 78H160c30-16 70-32 70-78z" fill="#2b1c14" opacity=".9"/>
+              <circle cx="430" cy="190" r="56" fill="none" stroke="#c9432c" stroke-width="8"/>
+              <path d="M430 150v80M390 190h80" stroke="#c9432c" stroke-width="4"/>
+              <text x="430" y="284" text-anchor="middle" font-size="15" letter-spacing="4" fill="#4a563f" font-family="serif">通 灵 宝 玉</text>
+              <path d="M60 320h520" stroke="#8c9b82" stroke-width="2"/>
+            </svg>
+          </figure>
+          <h3>《宝玉为什么总在回避长大：成长弧线的四段解读》</h3>
+          <p class="desc">从“摔玉”到“出家”，创作者把贾宝玉的成长弧线放在当代青年的焦虑语境中讨论。片中引用原文与自绘分镜对照，弹幕最多的一集。</p>
+          <div class="tagrow"><span class="tag">知识科普</span><span class="tag">成长</span><span class="tag">高清</span></div>
+          <div class="meta"><span>创作者：栊翠庵主</span><span>播放 19.3 万</span><span>时长 22:07</span></div>
+          <div class="foot">
+            <button class="act" data-like>👍 点赞 <span>874</span></button>
+            <button class="act" data-save>♡ 收藏</button>
+            <button class="act" data-share>分享</button>
+          </div>
+        </article>
+      </div>
+      <hr class="rule" style="margin-top:34px;">
+      <ul class="rec-list" aria-label="更多视频条目">
+        <li>
+          <h3><span class="num">06</span>《同框的五个名场面：镜头里的贾宝玉王熙凤》</h3>
+          <div class="tagrow"><span class="tag">深度测评</span><span class="tag">拉片</span></div>
+          <p>逐帧分析站位、视线与光线，解释为什么这两个人一同出现在画面里时，总有一种说不清的张力。</p>
+          <div class="meta"><span>创作者：藕香榭</span><span>播放 16.5 万</span><span>点赞 1,320</span><span>收藏 2,048</span></div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><button class="act" data-like>👍 点赞</button><button class="act" data-save>♡ 收藏</button></div>
+        </li>
+        <li>
+          <h3><span class="num">07</span>《荣国府的账簿：王熙凤的管理学》</h3>
+          <div class="tagrow"><span class="tag">行业观察</span><span class="tag">管理</span></div>
+          <p>把王熙凤的管家方式与现代组织管理做类比，不夸张、不拔高，只讲原文里真实的细节。</p>
+          <div class="meta"><span>创作者：稻香村笔记</span><span>播放 13.2 万</span><span>点赞 760</span><span>收藏 1,120</span></div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><button class="act" data-like>👍 点赞</button><button class="act" data-save>♡ 收藏</button></div>
+        </li>
+        <li>
+          <h3><span class="num">08</span>《判词到结局：三种改编版本的取舍》</h3>
+          <div class="tagrow"><span class="tag">文化访谈</span><span class="tag">改编</span></div>
+          <p>对比三种影视版本对王熙凤结局的处理，讨论创作者面对经典时应当承担的责任与可拥有的自由。</p>
+          <div class="meta"><span>创作者：怡红影画编辑部</span><span>播放 12.7 万</span><span>点赞 688</span><span>收藏 940</span></div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><button class="act" data-like>👍 点赞</button><button class="act" data-save>♡ 收藏</button></div>
+        </li>
+        <li>
+          <h3><span class="num">09</span>《开放日实录：一集考据视频如何被做出来》</h3>
+          <div class="tagrow"><span class="tag">创作幕后</span><span class="tag">品牌故事</span></div>
+          <p>走进剪辑房与资料室，从原文抄录、版本比对到配乐挑选，完整呈现一次严谨的内容生产。</p>
+          <div class="meta"><span>官方发布</span><span>播放 8.4 万</span><span>点赞 512</span><span>收藏 606</span></div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;"><button class="act" data-like>👍 点赞</button><button class="act" data-save>♡ 收藏</button></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 主题解析 -->
+  <section id="analysis" class="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">DEEP READING</span>
+          <h2>主题解析：读懂贾宝玉王熙凤，就是读懂一部人情结构</h2>
+        </div>
+        <p>本栏目由怡红影画编辑部与签约创作者共同维护，所有观点均标注原文出处，欢迎社区讨论与指正。</p>
+      </div>
+      <div class="analysis-grid">
+        <div>
+          <h3>一、两个人处在同一张关系网的不同位置</h3>
+          <p>讨论贾宝玉王熙凤，最容易落入的误区是把他们当成两个孤立的性格样本。事实上，他们共享同一套宗族结构，却分别占据了结构里最特殊的两端。贾宝玉是荣国府被寄予厚望的嫡孙，他的“无事忙”之所以成立，恰恰因为整个家族替他挡住了大部分现实压力；王熙凤则是被临时授予管理权的少奶奶，她的精干背后是随时可能被收回的授权。一个被保护，一个被使用，这种位置差异决定了两人的语言方式与行动半径。我们在视频中反复提示这一点：当观众说“宝玉天真、凤姐世故”时，其实描述的不是性格，而是结构给予他们的不同剧本。</p>
+          <p>从叙事功能上看，贾宝玉承担的是“质疑者”的角色，他不断用孩子气的方式戳破成人世界的虚伪；王熙凤承担的是“执行者”的角色，她必须在虚伪的规则里完成真实的治理。怡红影画在系列视频里做过一次对照实验：把两人在同一回目中的台词并置阅读，会发现很多表面上毫不相干的句子，实际上在回答同一个问题——人在规则里还能保留多少自己。这个问题在今天的职场、家庭与社区生活中依然成立，这也是这组人物关系能持续引发讨论的原因。</p>
+          <h3>二、语言机锋：王熙凤的“会说话”是如何被建构的</h3>
+          <p>王熙凤的语言能力常被概括为“会说话”，但“会说话”本身是一个过于笼统的评价。在细读中，我们把她的语言拆成三个层次：第一层是情绪安抚，她擅长在冲突现场用一句玩笑把气氛降下来；第二层是权力宣示，她会在看似随意的寒暄里完成对下属的边界划定；第三层是自我保护的模糊表达，很多关键表态她并不说死，而是给自己留下回旋空间。这三层并不是割裂的技巧，而是一套在高压环境中长出来的生存策略。理解了这一点，观众在重看那些经典段落时，会更容易察觉台词的弦外之音。</p>
+          <p>与之相对，贾宝玉的语言往往是“反策略”的。他说话不太计算后果，甚至有意用不合时宜的直白去破坏场面的平衡。这并不是因为他不懂规则，而是因为他所处的保护位置允许他这样做。把两人的语言放在一起看，会发现一种互补的张力：凤姐的语言在建设秩序，宝玉的语言在拆解秩序，二者共同构成了文本内部的对话。怡红影画在制作相关视频时，会为每一句关键台词标注“场合、对象、目的”三个维度，让观众自己判断这句话到底是安慰、试探还是警告。</p>
+          <h3>三、影像改编的判断标准：忠实与再创造之间</h3>
+          <p>把贾宝玉王熙凤搬上屏幕，最难的不是还原服饰与场景，而是决定保留哪些模糊。文本里大量留白，恰恰是人物魅力的来源。改编如果过度解释，就会把复杂的人变成单薄的功能符号。怡红影画在自制的改编分析视频里提出一个判断标准：任何新增的情节，都必须能在原文中找到至少一处情绪依据，否则宁可留白。这条标准并不新，但它能有效约束创作者随意发挥的冲动，也让每一次再创造都经得起社区观众的反复讨论。</p>
+          <p>我们也注意到，观众对改编的容忍度正在变化。过去观众更容易接受“忠于原著”的口号，现在他们更愿意看到创作者给出明确的取舍理由。因此，本栏目会在每期视频的简介区附上参考版本与原文页码，方便观众自行核验。这种做法看起来增加了工作量，却实实在在提升了内容的可信度，也是怡红影画作为官方网站长期坚持的专业底线。</p>
+          <div class="quote">“不要急着给人物下结论，先看看他被放在了什么位置上。”——怡红影画编辑部</div>
+        </div>
+        <aside class="side">
+          <span class="kicker">人物脉络速览</span>
+          <h3 style="margin-top:6px;border-left:0;padding-left:0;color:var(--ink);">贾宝玉王熙凤关键词</h3>
+          <ul class="timeline">
+            <li><b>宗族位置</b><span>嫡孙与被授权的管家，同一结构的两端</span></li>
+            <li><b>语言策略</b><span>反策略的直白 vs 三层结构的机锋</span></li>
+            <li><b>叙事功能</b><span>质疑者与执行者的互补张力</span></li>
+            <li><b>影像改编</b><span>保留留白，新情节需有情绪依据</span></li>
+            <li><b>当代回响</b><span>规则与自我之间的持续提问</span></li>
+          </ul>
+          <p style="font-size:.82rem;color:#7a6353;margin-top:14px;">以上脉络对应本品牌官方系列视频第 1—4 集，可在“视频精选”区按标签筛选观看。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">SPECIAL SERIES</span>
+          <h2>专题企划：从一集视频到一条完整内容生态</h2>
+        </div>
+        <p>每个专题由一位主理创作者牵头，编辑部提供考据支持。更新状态实时同步，欢迎社区参与投票与投稿。</p>
+      </div>
+      <div class="topics">
+        <article class="topic">
+          <span class="status">● 连载中 · 已更新 6 集</span>
+          <h3>《回廊对读》人物双线计划</h3>
+          <p style="font-size:.88rem;color:#5a4434;">把贾宝玉王熙凤放在同一回目中并置阅读，每集 20 分钟，配合手绘关系图与原文朗读。</p>
+          <ul>
+            <li>第 4 集：宗族结构里的彼此映照</li>
+            <li>第 5 集：同一场宴会上的两种沉默</li>
+            <li>第 6 集：府中仆从如何评价这两个人</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status">● 连载中 · 已更新 4 集</span>
+          <h3>《台词卡片》语言分析小课</h3>
+          <p style="font-size:.88rem;color:#5a4434;">为每句关键台词制作一张信息卡片，标注场合、对象与目的，适合反复观看与笔记整理。</p>
+          <ul>
+            <li>卡片 01：寒暄里的权力边界</li>
+            <li>卡片 02：玩笑话的三种用法</li>
+            <li>卡片 03：沉默也是一种表态</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status">○ 筹备中 · 12 月上线</span>
+          <h3>《改编现场》创作者圆桌</h3>
+          <p style="font-size:.88rem;color:#5a4434;">邀请影视改编与文学研究两端的创作者对谈，讨论忠实与再创造的边界，报名通道已开放。</p>
+          <ul>
+            <li>议题一：留白要不要被填满</li>
+            <li>议题二：选角背后的判断标准</li>
+            <li>议题三：观众反馈如何进入创作</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者 -->
+  <section id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">CREATORS</span>
+          <h2>创作者矩阵：让专业的人讲专业的事</h2>
+        </div>
+        <p>怡红影画签约创作者均经过文本能力与影像能力双重审核。以下是本季度活跃的六位作者，点击可查看简介。</p>
+      </div>
+      <div class="authors">
+        <article class="author">
+          <div class="avatar" style="background:#c9432c;">棠</div>
+          <h3>棠荫斋</h3>
+          <div class="field">人物图谱 · 结构分析</div>
+          <p>文本考据出身，擅长把庞杂的家族关系画成可读的图谱。作品节奏稳，注重原文出处，是品牌《回廊对读》专题的主理人。</p>
+          <div class="nums"><span>作品 86</span><span>粉丝 12.4 万</span></div>
+          <button class="act" data-author="棠荫斋">查看简介</button>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#6b6a3a;">枕</div>
+          <h3>枕霞旧友</h3>
+          <div class="field">语言分析 · 人物访谈</div>
+          <p>关注人物说话的方式，善于从一句台词里拆出三层意思。做过十二年编辑，镜头前的表达克制而清楚，深受社区观众信赖。</p>
+          <div class="nums"><span>作品 74</span><span>粉丝 10.8 万</span></div>
+          <button class="act" data-author="枕霞旧友">查看简介</button>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#8c5a2b;">栊</div>
+          <h3>栊翠庵主</h3>
+          <div class="field">成长议题 · 知识科普</div>
+          <p>擅长把古典文本与当代青年的处境连接，不煽情、不说教。视频常被用作读书会讨论材料，口碑稳定，更新节奏规律。</p>
+          <div class="nums"><span>作品 63</span><span>粉丝 9.6 万</span></div>
+          <button class="act" data-author="栊翠庵主">查看简介</button>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#3f5a63;">藕</div>
+          <h3>藕香榭</h3>
+          <div class="field">影像拉片 · 镜头语言</div>
+          <p>从剪辑台走出来的创作者，习惯逐帧分析画面调度。她做的同框场面拆解系列，是品牌站内收藏量最高的内容之一。</p>
+          <div class="nums"><span>作品 51</span><span>粉丝 8.2 万</span></div>
+          <button class="act" data-author="藕香榭">查看简介</button>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#7a4a7a;">稻</div>
+          <h3>稻香村笔记</h3>
+          <div class="field">行业观察 · 管理视角</div>
+          <p>把古典文本里的组织管理经验讲给现代职场人听，案例具体、结论克制。合作过多个文化机构的内容项目，专业度高。</p>
+          <div class="nums"><span>作品 44</span><span>粉丝 6.9 万</span></div>
+          <button class="act" data-author="稻香村笔记">查看简介</button>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#a3541f;">编</div>
+          <h3>怡红影画编辑部</h3>
+          <div class="field">官方发布 · 品牌故事</div>
+          <p>品牌官方账号，负责企业动态、开放日记录与年度企划发布。所有内容标注官方来源，欢迎社区监督与反馈，用户至上。</p>
+          <div class="nums"><span>作品 38</span><span>粉丝 15.1 万</span></div>
+          <button class="act" data-author="怡红影画编辑部">查看简介</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评价 -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">COMMUNITY VOICES</span>
+          <h2>口碑评价：来自社区的真实声音</h2>
+        </div>
+        <p>我们保留长评与短评的原貌，不做修饰。评分摘要每季度更新一次，数据来自站内真实观看与收藏记录。</p>
+      </div>
+      <div class="score-sum">
+        <b>4.8</b>
+        <span>综合口碑分（满分 5 分）<br>基于 12,684 条有效评价 · 本季度更新</span>
+      </div>
+      <div class="reviews">
+        <article class="review"><div class="who">青埂峰下</div><p>看《关系图谱》之前，我一直以为宝玉和凤姐只是亲戚关系。看完才意识到，原来他们在结构里的位置那么不同，讲得很清楚。</p><div class="meta">★★★★★ · 观看 3 集 · 收藏</div></article>
+        <article class="review"><div class="who">moonlit reed</div><p>语言分析那集特别好，卡片法我直接拿来做了读书笔记，比我自己瞎划重点有效多了。</p><div class="meta">★★★★★ · 观看 6 集</div></article>
+        <article class="review"><div class="who">三月的风</div><p>画质确实高清，考据也扎实。唯一想提的是希望能出音频版，通勤的时候想听。</p><div class="meta">★★★★☆ · 建议</div></article>
+        <article class="review"><div class="who">老周读书</div><p>作为一个教了二十年语文的人，我很认可这种把原文出处标出来的做法，给学生看也放心。</p><div class="meta">★★★★★ · 教师用户</div></article>
+        <article class="review"><div class="who">小满</div><p>改编取舍那集讨论区吵翻了，但我觉得这正是好内容该有的效果，能让人认真吵起来。</p><div class="meta">★★★★☆ · 参与讨论</div></article>
+        <article class="review"><div class="who">浣花溪客</div><p>开放日的视频很真诚，没有摆拍感，能看到一间剪辑房真实的样子。</p><div class="meta">★★★★★ · 收藏</div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 & 合作 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">BRAND NEWS</span>
+          <h2>企业动态与合作品牌</h2>
+        </div>
+        <p>官方发布的最新进展与长期合作伙伴。所有动态均可在站内检索，欢迎媒体与机构联系。</p>
+      </div>
+      <div class="analysis-grid" style="gap:36px;">
+        <div>
+          <ul class="news">
+            <li><time>2026-11-28</time><div><b>《回廊对读》第 4 集上线</b><p>贾宝玉王熙凤关系图谱专题更新，同步开启创作者激励计划第 2 期报名。</p></div></li>
+            <li><time>2026-11-16</time><div><b>品牌开放日顺利举办</b><p>共接待 120 位社区用户，现场演示一集考据视频的完整生产流程。</p></div></li>
+            <li><time>2026-10-30</time><div><b>高清片库扩容完成</b><p>历史节目全部升级至 1080P 正版片源，观看体验与下载链路同步优化。</p></div></li>
+            <li><time>2026-10-12</time><div><b>年度口碑报告发布</b><p>综合社区评价与收藏数据，形成 2026 年度内容品质报告，开放下载。</p></div></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="font-size:1rem;color:var(--red-d);">长期合作伙伴</h3>
+          <div class="partners">
+            <span class="partner">拾光书房</span>
+            <span class="partner">青简文化</span>
+            <span class="partner">旧雨影像社</span>
+            <span class="partner">南窗出版</span>
+            <span class="partner">白鹿剧场</span>
+            <span class="partner">纸间美术馆</span>
+          </div>
+          <p style="font-size:.84rem;color:#6d5646;margin-top:16px;">合作包含联合出品、版权共研与线下放映，品牌始终秉持多元、包容、创新的合作原则，欢迎更多机构加入。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">HELP CENTER</span>
+          <h2>常见问题：关于怡红影画官方网站</h2>
+        </div>
+        <p>整理社区最常被问到的八个问题，持续运营中会不断补充。</p>
+      </div>
+      <details><summary>怡红影画是做什么的？</summary><p>怡红影画是一个专注红楼梦人物谱系与文本细读的视频品牌，官方网站持续发布原创高清解说、人物访谈与改编分析内容，并提供创作者社区与投稿入口。</p></details>
+      <details><summary>内容是否需要付费观看？</summary><p>大部分影像免费开放，部分深度考据课程与高清下载包为付费内容，所有付费项目均在页面明确标注，并支持开具电子凭证。</p></details>
+      <details><summary>我可以投稿吗？</summary><p>可以。站内设有投稿入口，提交后可查看审核状态。我们欢迎真实、有细节、注明原文出处的内容，编辑部会在一周内给出反馈。</p></details>
+      <details><summary>视频中的原文引用是否标注来源？</summary><p>是。每集视频的简介区都会附参考版本与段落位置，方便观众自行核验，这也是品牌长期坚持的专业标准。</p></details>
+      <details><summary>如何加入创作者激励计划？</summary><p>在公告条或专题区进入报名页，填写擅长领域与代表作品即可。审核通过后会获得官方流量扶持与联合出品机会。</p></details>
+      <details><summary>支持哪些设备观看？</summary><p>页面自适应手机、平板与桌面浏览器，正版片源均提供多码率切换，弱网环境下也能顺畅播放。</p></details>
+      <details><summary>能否申请线下放映？</summary><p>可以。学校、书店与图书馆均可通过联系我们提交申请，我们会提供片源授权与现场讲解支持，属于品牌社会责任项目之一。</p></details>
+      <details><summary>发现内容问题如何反馈？</summary><p>每条内容下方都有反馈入口，也可通过页脚邮箱联系编辑部。我们承诺在三个工作日内受理，并对有效反馈给出处理说明。</p></details>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="contact-band" id="contact">
+    <div class="wrap inner">
+      <div>
+        <span class="kicker" style="color:#f0c869;">JOIN THE COMMUNITY</span>
+        <h2 style="margin-top:8px;">把你的解读，放进怡红影画的内容生态</h2>
+        <p>无论是人物考据、拉片分析还是改编创作，只要足够真诚、有细节，我们都愿意提供舞台。投稿入口全年开放，成长与陪伴是社区最重要的两个词。</p>
+        <div class="acts">
+          <button class="btn" data-submit>我要投稿</button>
+          <button class="btn ghost" data-share>复制本站链接</button>
+        </div>
+      </div>
+      <div class="contact-info">
+        <p><b>商务合作</b>：brand@yihongpictures.example</p>
+        <p><b>投稿咨询</b>：creator@yihongpictures.example</p>
+        <p><b>线下放映</b>：screening@yihongpictures.example</p>
+        <p style="font-size:.8rem;opacity:.8;">工作日 10:00—18:00 受理，节假日顺延。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div><span class="mark">怡</span><b>怡红影画</b></div>
+        <p style="margin-top:12px;line-height:1.8;">怡红影画官方网站，专注贾宝玉王熙凤等经典人物的原创影像解读。我们相信真实、温暖与力量来自对文本的耐心，也来自持续运营的社区。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">视频精选</a></li>
+          <li><a href="#analysis">主题解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#reviews">口碑评价</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#contact">联系投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#news">合作品牌</a></li>
+          <li><a href="#analysis">品牌故事</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 怡红影画官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：京ICP备2026021147号-1 · 内容版权归创作者所有，未经授权禁止转载</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var nav = document.getElementById('mainNav');
+  var toggle = document.getElementById('menuToggle');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  var search = document.getElementById('siteSearch');
+  var hint = document.getElementById('searchHint');
+  var index = ['贾宝玉王熙凤关系图谱','王熙凤语言分析','宝玉成长弧线','同框名场面拉片','判词与结局改编','创作幕后开放日','创作者激励计划'];
+  search.addEventListener('input', function(){
+    var v = search.value.trim();
+    if(!v){ hint.classList.remove('on'); hint.textContent=''; return; }
+    var hits = index.filter(function(t){ return t.indexOf(v) !== -1; });
+    hint.textContent = hits.length ? '找到 ' + hits.length + ' 条相关：' + hits.slice(0,3).join('、') : '暂无匹配，试试“王熙凤”或“关系图谱”';
+    hint.classList.add('on');
+  });
+  search.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      hint.textContent = search.value.trim() ? '已记录检索：“' + search.value.trim() + '”，正文列表已高亮相关内容' : '请输入关键词';
+      hint.classList.add('on');
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.searchbox')) hint.classList.remove('on');
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('on'); }, 1900);
+  }
+
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var sp = likeBtn.querySelector('span');
+      var liked = likeBtn.classList.toggle('liked');
+      if(sp){
+        var n = parseInt(sp.textContent.replace(/,/g,''),10) || 0;
+        n += liked ? 1 : -1;
+        sp.textContent = n.toLocaleString('en-US');
+      }
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('[data-save]');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '♥ 已收藏' : '♡ 收藏';
+      showToast(saved ? '已加入你的收藏夹' : '已取消收藏');
+      return;
+    }
+    var shareBtn = e.target.closest('[data-share]');
+    if(shareBtn){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可分享给同好');
+        }).catch(function(){
+          showToast('分享方式：微信 / 微博 / QQ（示范）');
+        });
+      } else {
+        showToast('分享方式：微信 / 微博 / QQ（示范）');
+      }
+      return;
+    }
+    var authorBtn = e.target.closest('[data-author]');
+    if(authorBtn){
+      openModal('创作者简介 · ' + authorBtn.getAttribute('data-author'),
+        '<p>该创作者已通过怡红影画的文本与影像双重审核，长期在站内发布原创内容，作品均标注原文出处。</p><p style="font-size:.84rem;color:#7a6353;">如需与其合作或参与联合企划，可通过投稿入口留言，编辑部将协助对接。</p>');
+      return;
+    }
+    var submitBtn = e.target.closest('[data-submit]');
+    if(submitBtn){
+      openModal('投稿入口',
+        '<label for="subj">投稿主题</label><input id="subj" style="width:100%;font-family:inherit;padding:9px;border:1px solid rgba(43,28,20,.16);border-radius:4px;background:#fffdf7;margin-bottom:12px;" placeholder="例如：贾宝玉王熙凤同框场面拉片">' +
+        '<label for="body">内容简介</label><textarea id="body" placeholder="请简述你的角度、参考原文与预计时长"></textarea>' +
+        '<p style="margin-top:12px;"><button class="btn" id="sendSubmit">提交审核</button></p>');
+      setTimeout(function(){
+        var send = document.getElementById('sendSubmit');
+        if(send){
+          send.addEventListener('click', function(){
+            closeModal();
+            showToast('投稿已提交，编辑部将在一周内反馈');
+          });
+        }
+      }, 30);
+    }
+  });
+
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('on');
+  }
+  function closeModal(){ mask.classList.remove('on'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('on', window.scrollY > 600);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
